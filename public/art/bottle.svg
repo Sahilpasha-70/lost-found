@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Blue steel water bottle with a sailboat sticker">
+  <rect width="400" height="300" fill="#f7e8e3"/>
+  <ellipse cx="200" cy="268" rx="76" ry="12" fill="#231917" opacity=".14"/>
+  <g transform="rotate(6 200 150)">
+    <rect x="178" y="22" width="44" height="30" rx="8" fill="#231917"/>
+    <rect x="170" y="48" width="60" height="20" rx="6" fill="#3a3330"/>
+    <path d="M166 68 H234 C250 68 256 84 256 100 V250 C256 262 248 270 236 270 H164 C152 270 144 262 144 250 V100 C144 84 150 68 166 68Z" fill="#2f6fb3"/>
+    <path d="M144 120 H256 M144 130 H256" stroke="#1f4f86" stroke-width="3" opacity=".6"/>
+    <path d="M160 80 C152 96 152 120 152 150 V240" stroke="#7fb2ea" stroke-width="8" stroke-linecap="round" fill="none" opacity=".55"/>
+    <circle cx="204" cy="188" r="30" fill="#fff8f6"/>
+    <path d="M204 164 V196 M204 166 L224 190 H204 M202 172 L186 190 H202" fill="#b23f2a" stroke="#b23f2a" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M184 198 H226 L220 206 H190Z" fill="#136b61"/>
+    <path d="M150 232 l8 -6 l8 8 l-4 8 l-9 -3z" fill="#1f4f86" opacity=".55"/>
+  </g>
+</svg>

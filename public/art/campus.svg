@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a college campus with a clock tower, trees and a walkway">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffdcbe"/>
+      <stop offset="1" stop-color="#ffece6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="620" fill="url(#sky)"/>
+  <circle cx="930" cy="170" r="92" fill="#ffb877" opacity=".75"/>
+  <circle cx="930" cy="170" r="140" fill="#ffb877" opacity=".25"/>
+  <g fill="#fff" opacity=".85">
+    <rect x="120" y="120" width="170" height="26" rx="13"/><rect x="170" y="98" width="110" height="26" rx="13"/>
+    <rect x="620" y="76" width="150" height="24" rx="12"/><rect x="660" y="56" width="90" height="24" rx="12"/>
+  </g>
+  <path d="M0 430 C150 360 300 380 450 410 C620 445 760 360 920 380 C1040 395 1120 430 1200 410 V620 H0Z" fill="#f4b8a8"/>
+  <path d="M0 480 C200 430 380 470 560 470 C760 470 940 420 1200 470 V620 H0Z" fill="#e89a86"/>
+  <!-- main building -->
+  <g>
+    <rect x="300" y="330" width="600" height="190" fill="#b23f2a"/>
+    <rect x="300" y="330" width="600" height="14" fill="#962f1d"/>
+    <rect x="540" y="196" width="120" height="324" fill="#c94d36"/>
+    <path d="M530 196 L600 118 L670 196Z" fill="#962f1d"/>
+    <rect x="596" y="84" width="8" height="40" fill="#962f1d"/>
+    <circle cx="600" cy="238" r="26" fill="#fff8f6"/>
+    <circle cx="600" cy="238" r="21" fill="none" stroke="#962f1d" stroke-width="3"/>
+    <path d="M600 238 V222 M600 238 L612 244" stroke="#962f1d" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#ffdad3">
+      <rect x="330" y="368" width="34" height="56" rx="17"/><rect x="390" y="368" width="34" height="56" rx="17"/>
+      <rect x="450" y="368" width="34" height="56" rx="17"/><rect x="716" y="368" width="34" height="56" rx="17"/>
+      <rect x="776" y="368" width="34" height="56" rx="17"/><rect x="836" y="368" width="34" height="56" rx="17"/>
+      <rect x="566" y="290" width="26" height="44" rx="13"/><rect x="608" y="290" width="26" height="44" rx="13"/>
+    </g>
+    <path d="M560 520 V450 a40 40 0 0 1 80 0 V520Z" fill="#3d0904"/>
+    <rect x="330" y="464" width="34" height="56" fill="#962f1d"/><rect x="390" y="464" width="34" height="56" fill="#962f1d"/>
+    <rect x="450" y="464" width="34" height="56" fill="#962f1d"/><rect x="716" y="464" width="34" height="56" fill="#962f1d"/>
+    <rect x="776" y="464" width="34" height="56" fill="#962f1d"/><rect x="836" y="464" width="34" height="56" fill="#962f1d"/>
+  </g>
+  <!-- walkway -->
+  <path d="M520 520 H680 L760 620 H440Z" fill="#fff8f6" opacity=".9"/>
+  <path d="M0 520 H1200 V620 H0Z" fill="#d97a63" opacity=".55"/>
+  <path d="M520 520 H680 L760 620 H440Z" fill="#fff1ec"/>
+  <!-- trees -->
+  <g>
+    <rect x="156" y="440" width="12" height="84" fill="#7a3a2a"/>
+    <circle cx="162" cy="418" r="58" fill="#136b61"/><circle cx="130" cy="446" r="38" fill="#1b8173"/><circle cx="196" cy="448" r="40" fill="#1b8173"/>
+    <rect x="1034" y="450" width="12" height="74" fill="#7a3a2a"/>
+    <circle cx="1040" cy="430" r="52" fill="#136b61"/><circle cx="1010" cy="456" r="34" fill="#1b8173"/><circle cx="1072" cy="456" r="36" fill="#1b8173"/>
+    <rect x="62" y="480" width="10" height="44" fill="#7a3a2a"/><circle cx="67" cy="466" r="34" fill="#1b8173"/>
+    <rect x="1128" y="486" width="10" height="38" fill="#7a3a2a"/><circle cx="1133" cy="474" r="30" fill="#136b61"/>
+  </g>
+</svg>
